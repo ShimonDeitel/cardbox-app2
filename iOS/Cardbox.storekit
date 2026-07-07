@@ -1,0 +1,27 @@
+{
+  "identifier": "TEMPLATE",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "10000001",
+      "localizations": [
+        {
+          "description": "Set completion tracker & value trend notes",
+          "displayName": "Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.shimondeitel.cardlog.pro",
+      "referenceName": "Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
